@@ -1,0 +1,22 @@
+public class Main {
+
+    public static void main(String[] args){
+
+        Book b1 =
+        new Book(
+        1,
+        "Java Programming",
+        499
+        );
+
+        Book b2 =
+        new Book(
+        2,
+        "Spring Boot",
+        699
+        );
+
+        b1.display();
+        b2.display();
+    }
+}

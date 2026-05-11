@@ -1,0 +1,228 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f5f7ff;
+}
+
+header{
+  background:white;
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1{
+  color:#4a6cf7;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:black;
+  font-weight:bold;
+}
+
+.hero{
+  text-align:center;
+  padding:60px;
+}
+
+.hero h2{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.books{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+  padding:40px;
+}
+
+.book-card{
+  background:white;
+  width:280px;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.book-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.book-card h3{
+  margin-top:15px;
+}
+
+.book-card p{
+  margin-top:10px;
+}
+
+.book-card button{
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  background:#4a6cf7;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.cart-container,
+.checkout-container,
+.login-container{
+    width:400px;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(12px);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    text-align:center;
+    background-color: rgb(205, 169, 50);
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+}.books{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    padding:50px;
+}
+
+.book-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+.book-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.book-card img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+}
+
+.book-card h3{
+
+    padding:15px 15px 5px;
+}
+
+.author{
+
+    padding:0 15px;
+
+    color:gray;
+    font-size: 25px;
+}
+
+.price{
+
+    padding:10px 15px;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    color:#4a6cf7;
+}
+
+.book-card button{
+
+    margin:15px;
+
+    padding:12px;
+
+    width:90%;
+
+    border:none;
+
+    background:#4a6cf7;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+}
+
+.book-card button:hover{
+
+    background:#3451d1;
+}
+
+.pooja{
+
+font-size: 40px;
+color: green;
+font-weight: bold;
+}
+.mine{
+  font-size: 90px;
+  color:black
+
+
+
+}
+h3{
+
+  font-size: 20px;
+}
+
+h2{
+
+  font-size: 90px;
+}
+.pagesss{
+
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.keerr{
+
+background-color: rgb(205, 169, 50);
+
+}

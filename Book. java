@@ -1,0 +1,21 @@
+public class Book {
+
+    int id;
+    String title;
+    double price;
+
+    public Book(int id,
+                String title,
+                double price){
+
+        this.id = id;
+        this.title = title;
+        this.price = price;
+    }
+
+    public void display(){
+
+        System.out.println(
+        title + " - ₹" + price);
+    }
+}

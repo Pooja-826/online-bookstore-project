@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cart</title>
+
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.poojacart{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cart-container{
+    width:600px;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    color:white;
+    height: 400px;
+}
+
+.cartsection{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:40px;
+    color:white;
+}
+
+#cartItems{
+    margin-top:20px;
+}
+
+#total{
+    text-align:center;
+    margin-top:50px;
+    font-size:24px;
+    color:#00e5ff;
+
+}
+
+</style>
+
+</head>
+
+<body>
+<div class="keerr">
+    <div class="poojacart">
+
+        <div class="cart-container">
+
+            <h2 class="cartsection">Your Cart</h2>
+
+            <div id="cartItems"></div>
+
+            <h3 id="total"></h3>
+
+        </div>
+
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
+
